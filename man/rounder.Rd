@@ -13,18 +13,18 @@ rounder(x)
 An integer element or vector
 }
 \description{
-Function \code{\link{base::round}} rounds - by default -  the number \code{1.5} to
+Function \code{\link[base]{round}} rounds - by default -  the number \code{1.5} to
 integer \code{2} and the number \code{2.5} also to integer \code{2}. The reason for this
 behaviour is the IEC 60559 standard where a 5 is expected to be rounded to the
 even digit. This function provides an integer rounding alternative to
-\code{\link{base::round}}.
+\code{\link[base]{round}}.
 }
 \examples{
+library(magrittr)
 # rounds weirdly
 c(0.5, 1.5, 2.5, 3.5) \%>\% round()
 # rounds correctly
 c(0.5, 1.5, 2.5, 3.5) \%>\% rounder()
-
 }
 \author{
 Gerko Vink \email{g.vink@uu.nl} and Hanne Oberman \email{h.i.oberman@uu.nl}
